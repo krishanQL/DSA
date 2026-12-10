@@ -1,7 +1,7 @@
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
-        new_s="".join(sorted(s))
-        new_t="".join(sorted(t))
+        new_s=sorted(s)
+        new_t=sorted(t)
 
         if len(s)!=len(t):
             return False
